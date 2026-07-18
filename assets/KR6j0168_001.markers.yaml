@@ -5797,6 +5797,7 @@ markers:
   - {type: punctuation, offset: 14183, content: 。, id: ''}
   - {type: 'tls:seg', offset: 14183, content: '', id: KR6j0168_T_001-0755a04.s2205}
   - {type: punctuation, offset: 14188, content: (, id: ''}
+  - {type: voice, offset: 14188, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 14189, content: +, id: ''}
   - {type: punctuation, offset: 14190, content: ), id: ''}
   - {type: punctuation, offset: 14191, content: 。, id: ''}
@@ -13808,4 +13809,4 @@ markers:
   - {type: indent, offset: 31463, content: 　, id: ''}
   - {type: substitution, offset: 31473, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   back: []
-hash: sha256:68643f3e6fe9fe4efc91614da266afa8385f727fc9318eb9e901e80e3e76c719
+hash: sha256:7e9a468be6e52db4ee9c08394faef09805f32c566b85fda6ad6a4cc93f2f5f02

@@ -9,7 +9,7 @@ assets:
   - {seq: 2, filename: KR6j0168_002.yaml, hash: 'sha256:dea998bc4d742495a7f87d30117188db207118376f4f71eee9abed1a480d086d'}
   - {seq: 3, filename: KR6j0168_003.yaml, hash: 'sha256:968d74ede0f854ff89be44133c08ddfe089288566c6f7d721244fa6032aed416'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0168_001.markers.yaml, hash: 'sha256:68643f3e6fe9fe4efc91614da266afa8385f727fc9318eb9e901e80e3e76c719'}
+  - {seq: 1, role: markers, filename: assets/KR6j0168_001.markers.yaml, hash: 'sha256:7e9a468be6e52db4ee9c08394faef09805f32c566b85fda6ad6a4cc93f2f5f02'}
   - {seq: 2, role: markers, filename: assets/KR6j0168_002.markers.yaml, hash: 'sha256:4f8d05734e972b12c2e53aea6511000a335a5fccee91c1a018a84360bcbd4908'}
   - {seq: 3, role: markers, filename: assets/KR6j0168_003.markers.yaml, hash: 'sha256:80b2171ad77e2cfb14eb958310dac9fd5909ee7c3fc48bbcef4cf891deb51632'}
 table_of_contents:
@@ -67,7 +67,7 @@ metadata:
     path: data/tls/KR6j0168.xml
   edition:
     short: bkk
-hash: sha256:86845a6f288355cda0e6dcfbe769706298da32276244c87c57fd16c78469ca5c
+hash: sha256:e9c1061b715b4f457043e24b29b08cadc2c9b953735bd6613ae593e757636909
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
